@@ -1,0 +1,94 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img,
+iframe,
+video {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+.container {
+    width: min(100% - 40px, 1100px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+button,
+input,
+textarea,
+select {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 992px) {
+    .container {
+        width: min(100% - 36px, 900px);
+    }
+
+    .nav-container {
+        gap: 12px;
+    }
+
+    .nav-menu {
+        gap: 14px;
+    }
+
+    .nav-menu a,
+    .dropdown-btn {
+        font-size: 0.82rem;
+    }
+
+    .nav-btn-desktop {
+        padding: 9px 12px;
+        font-size: 0.78rem;
+        white-space: nowrap;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 75px 0 85px;
+    }
+
+    .hero-wrapper {
+        gap: 28px;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2.2rem, 4vw, 3rem);
+    }
+
+    .hero-image img {
+        height: 360px;
+    }
+
+    .menu-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+
+    .menu-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .stan-profile {
+        gap: 24px;
+    }
+}

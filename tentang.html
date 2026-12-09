@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tentang Kami - Dikantin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/konten.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   <nav class="navbar">
+    <div class="container nav-container">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo Dikantin">
+        </a>
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="tentang.html" class="active">Tentang Kami</a></li>
+            <li class="dropdown">
+                <button class="dropdown-btn">Panduan Kantin &#9662;</button>
+                <div class="dropdown-content">
+                    <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                    <a href="panduan_login.html">Tata Cara Login</a>
+                </div>
+            </li>
+            <li><a href="menu.html">Menu & Stan</a></li>
+            <li><a href="kontak.html">Kontak & Bantuan</a></li>
+        </ul>
+        <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+    <section class="tentang-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-size: 400px; position: relative;">
+        <div class="tentang-overlay"></div>
+
+        <div class="container tentang-wrapper" style="position: relative; z-index: 2;">
+            
+            <div class="tentang-text">
+                <h2 class="section-title" style="text-align: left; margin-bottom: 20px; color: #0B1E36;">Tentang Dikantin</h2>
+                <p>Dikantin adalah platform informasi kuliner kampus Politeknik Negeri Jember (Polije) yang memudahkan mahasiswa melihat daftar menu dan memilih kantin favorit.</p>
+                <p>Website ini murni sebagai <strong>profil visual</strong>. Untuk memesan, kamu akan langsung diarahkan ke aplikasi kantin mobile kami.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary" style="margin-top: 10px;">Kunjungi Kantin Mobile</a>
+            </div>
+
+            <div class="tentang-image-stack">
+                <div class="stack-card card-belakang" id="fotoBelakang">
+                    <img src="img/suasana kantin 1.jpeg" alt="Suasana Kantin 1">
+                </div>
+                <div class="stack-card card-depan" id="fotoDepan">
+                    <img src="img/suasanakantin_2.jpeg" alt="Suasana Kantin 2">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer" style="border-top: none; box-shadow: none;">
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+                
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+                
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/responsive-navbar.js"></script>
+</body>
+</html>

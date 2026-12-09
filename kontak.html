@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informasi Kontak - Dikantin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/konten.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Dikantin">
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li class="dropdown">
+                    <button class="dropdown-btn">Panduan Kantin &#9662;</button>
+                    <div class="dropdown-content">
+                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                        <a href="panduan_login.html">Tata Cara Login</a>
+                    </div>
+                </li>
+                <li><a href="menu.html">Menu & Stan</a></li>
+                <li><a href="kontak.html" class="active">Kontak & Bantuan</a></li>
+            </ul>
+            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-size: 400px; position: relative;">
+
+        <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
+
+        <div class="container" style="position: relative; z-index: 2;">
+            <h2 class="page-title">Kontak & Bantuan</h2>
+            <p class="page-subtitle">Temukan lokasi, jam operasional, dan kontak resmi kami.</p>
+
+            <div class="kantin-wrapper">
+
+                <div class="kafe-card kafe-info">
+                    <h3>Dikantin</h3>
+                    <p>Dikantin adalah tempat makan favorit mahasiswa Polije. Menyediakan berbagai minuman kekinian, kopi, dan camilan ringan dengan suasana nyaman untuk belajar maupun bersantai bersama teman.</p>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="info-text">
+                            <h4>Alamat Lengkap</h4>
+                            <p>Jl. Mastrip No. 3/80, Politeknik Negeri Jember, Kabupaten Jember, Jawa Timur 68121</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
+                        <div class="info-text">
+                            <h4>Jam Operasional</h4>
+                            <ul class="jam-list">
+                                <li><span>Senin - Jumat</span><span>07.00 - 16.00</span></li>
+                                <li><span>Sabtu - Minggu</span><span>Libur</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info-text">
+                            <h4>Telepon</h4>
+                            <p>(0331) 333 533</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="icon-box"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="info-text">
+                            <h4>Email</h4>
+                            <p>dikantin@polije.ac.id</p>
+                        </div>
+                    </div>
+
+                    <h4 class="kafe-sosmed-title">Media Sosial</h4>
+                    <div class="sosmed-icons">
+                        <a href="https://www.instagram.com/humaspolije?avpt=MWdsNGx0ZjZwMWVheA==" target="_blank" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@polijesip?_r=1&_t=ZS-9BvtujEsYYp" target="_blank" title="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://youtube.com/@polijesip?si=VKAsXormoR2fUojt" target="_blank" title="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 30px;">
+                    
+                    <div class="kafe-card kafe-maps">
+                        <h3>Lokasi di Maps</h3>
+                        <div class="maps-wrapper">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.377891789196!2d113.72228831478477!3d-8.15769029417886!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd695d2d4c3b7d7%3A0x8f8f5f8f8f8f8f8f!2sPoliteknik%20Negeri%20Jember!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                                allowfullscreen=""
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.app.goo.gl/fGKvBgGGXpDX1p9H8" target="_blank" class="maps-link">
+                            <i class="fa-solid fa-map-location-dot"></i> Buka di Google Maps
+                        </a>
+                    </div>
+
+                    <div class="kafe-card kafe-survei">
+                        <h3>Survei Kepuasan</h3>
+                        <p>Bantu kami meningkatkan kualitas layanan dengan mengisi survei singkat berikut. Pendapat Anda sangat berarti bagi kami!</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLScbaW1wE94gQnMmvouiGUshj8OxrLj8cr05GQs3ESYcYmO_NQ/viewform" target="_blank" class="maps-link" style="margin-top: 10px;">
+                            <i class="fa-solid fa-clipboard-list"></i> Isi Survei Kepuasan
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" style="border-top: none; box-shadow: none;">
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+                
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/responsive-navbar.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tata Cara Login - Dikantin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/konten.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Dikantin">
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li class="dropdown">
+                    <button class="dropdown-btn active">Panduan Kantin &#9662;</button>
+                    <div class="dropdown-content">
+                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                        <a href="panduan_login.html">Tata Cara Login</a>
+                    </div>
+                </li>
+                <li><a href="menu.html">Menu & Stan</a></li>
+                <li><a href="kontak.html">Kontak & Bantuan</a></li>
+            </ul>
+            
+            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-size: 400px; position: relative;">
+        
+        <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
+
+        <div class="container" style="position: relative; z-index: 2;">
+            <h2 class="page-title">Tata Cara Login</h2>
+            <p class="page-subtitle">Belum punya akun atau lupa cara masuk? Simak panduannya di bawah ini.</p>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <h3>Buka Aplikasi Dikantin</h3>
+                        <p>Pastikan aplikasi sudah terinstal di HP kamu. Buka aplikasi dan tunggu hingga halaman utama muncul.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">2</div>
+                    <div class="timeline-content">
+                        <h3>Pilih Menu Masuk (Login)</h3>
+                        <p>Jika belum punya akun, klik tombol "Daftar" terlebih dahulu. Jika sudah punya, klik tombol "Masuk".</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <h3>Masukkan Data Akun</h3>
+                        <p>Masukkan alamat email kampus atau nomor HP yang sudah terdaftar, beserta password kamu.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-number">4</div>
+                    <div class="timeline-content">
+                        <h3>Selesai</h3>
+                        <p>Klik tombol "Login" dan kamu akan diarahkan ke halaman utama aplikasi. Kamu sudah bisa mulai memesan!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" style="border-top: none; box-shadow: none;">
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+                
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+              
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/responsive-navbar.js"></script>
+</body>
+</html>

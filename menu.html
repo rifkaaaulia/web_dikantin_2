@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu & Stan - Dikantin Polije</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/konten.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="Logo Dikantin">
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tentang.html">Tentang Kami</a></li>
+                <li class="dropdown">
+                    <button class="dropdown-btn">Panduan Kantin &#9662;</button>
+                    <div class="dropdown-content">
+                        <a href="panduan_pesan.html">Panduan Pesan & Transaksi</a>
+                        <a href="panduan_login.html">Tata Cara Login</a>
+                    </div>
+                </li>
+                <li><a href="menu.html" class="active">Menu & Stan</a></li>
+                <li><a href="kontak.html">Kontak & Bantuan</a></li>
+            </ul>
+            
+            <a href="https://play.google.com/store/apps/details?id=com.tefa.dikatin&pcampaignid=web_share" target="_blank" class="btn btn-primary nav-btn-desktop">Install Sekarang</a>
+            
+            <button class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div id="daftar-kantin-view">
+        <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: cover; background-position: center; background-size: 400px; position: relative;">
+            
+            <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
+            
+            <div class="container" style="position: relative; z-index: 2;">
+                <h2 class="page-title">Pilih Stan Kantin</h2>
+                <p class="page-subtitle">Klik salah satu kantin di bawah ini untuk melihat profil dan menu lengkapnya.</p>
+
+                <div class="menu-grid" style="grid-template-columns: repeat(5, 1fr);">
+                    
+                    <!-- Kantin 1 -->
+                    <div class="kantin-card" onclick="bukaKantin(1)">
+                        <img src="img/stan/kantin_1.jpeg" alt="Kantin 1">
+                        <div class="card-body">
+                            <h3>Kantin 1</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 2 -->
+                    <div class="kantin-card" onclick="bukaKantin(2)">
+                        <img src="img/stan/kantin_2.jpeg" alt="Kantin 2">
+                        <div class="card-body">
+                            <h3>Kantin 2</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 3 -->
+                    <div class="kantin-card" onclick="bukaKantin(3)">
+                        <img src="img/stan/kantin_3.jpeg" alt="Kantin 3">
+                        <div class="card-body">
+                            <h3>Kantin 3</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 4 -->
+                    <div class="kantin-card" onclick="bukaKantin(4)">
+                        <img src="img/stan/kantin_4.jpeg" alt="Kantin 4">
+                        <div class="card-body">
+                            <h3>Kantin 4</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 5 -->
+                    <div class="kantin-card" onclick="bukaKantin(5)">
+                        <img src="img/stan/kantin_5.jpeg" alt="Kantin 5">
+                        <div class="card-body">
+                            <h3>Kantin 5</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 6 -->
+                    <div class="kantin-card" onclick="bukaKantin(6)">
+                        <img src="img/stan/kantin_6.jpeg" alt="Kantin 6">
+                        <div class="card-body">
+                            <h3>Kantin 6</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 7 -->
+                    <div class="kantin-card" onclick="bukaKantin(7)">
+                        <img src="img/stan/kantin_7.jpeg" alt="Kantin 7">
+                        <div class="card-body">
+                            <h3>Kantin 7</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 8 -->
+                    <div class="kantin-card" onclick="bukaKantin(8)">
+                        <img src="img/stan/kantin_8.jpeg" alt="Kantin 8">
+                        <div class="card-body">
+                            <h3>Kantin 8</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 9 -->
+                    <div class="kantin-card" onclick="bukaKantin(9)">
+                        <img src="img/stan/kantin_9.jpeg" alt="Kantin 9">
+                        <div class="card-body">
+                            <h3>Kantin 9</h3>
+                        </div>
+                    </div>
+                    <!-- Kantin 10 -->
+                    <div class="kantin-card" onclick="bukaKantin(10)">
+                        <img src="img/stan/kantin_10.jpeg" alt="Kantin 10">
+                        <div class="card-body">
+                            <h3>Kantin 10</h3>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <div id="detail-stan-view" style="display: none;">
+        
+        <section class="page-section" style="background-image: url('img/bg-food.jpeg'); background-size: 400px; background-position: center; position: relative;">
+            
+            <div class="menu-overlay" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(244, 247, 250, 0.85); z-index: 1;"></div>
+            
+            <div class="container" style="position: relative; z-index: 2;">
+                
+                <div style="margin-bottom: 20px;">
+                    <button onclick="kembaliKeDaftar()" class="btn btn-outline" style="border-color: #0B1E36; color: #0B1E36; padding: 10px 20px; font-weight: 600;">
+                        &larr; Kembali ke Daftar Stan
+                    </button>
+                </div>
+                <div class="stan-profile" style="margin-top: 0;">
+                    <div class="stan-image">
+                        <img id="img-stan" src="img/stan/kantin-1.jpeg" alt="Foto Stan">
+                    </div>
+                    <div class="stan-info">
+                        <h2 id="nama-stan">Kantin</h2>
+                        <p><strong>Deskripsi</strong><br><span id="desc-stan">Menyediakan aneka macam makanan dan minuman.</span></p>
+                        
+                        <div class="stan-jam">
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Senin - Jumat</p>
+                                <p>Sabtu - Minggu</p>
+                            </div>
+                            <div style="text-align: right;">
+                                <h4>&nbsp;</h4>
+                                <p>08.00 - 16.00</p>
+                                <p>Tutup</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 50px; background: #fff; padding: 30px; border-radius: 20px; box-shadow: 0 5px 20px rgba(0,0,0,0.05);">
+                    <h2 class="section-title" style="text-align: left; margin-bottom: 10px;">Menu</h2>
+                    <p style="color: #666; margin-bottom: 30px;">Pilihan makanan dan minuman di stan ini.</p>
+
+                    <h3 class="menu-category-title">Makanan</h3>
+                    <div class="menu-cards" id="list-makanan"></div>
+
+                    <h3 class="menu-category-title">Minuman</h3>
+                    <div class="menu-cards" id="list-minuman"></div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+   <footer class="footer" style="border-top: none; box-shadow: none;">
+        <div class="container footer-wrapper">
+            
+            <div class="footer-top" style="border-bottom: none; margin-bottom: 20px; padding-bottom: 0;">
+                <div class="footer-logo">
+                    <img src="img/logo-jti.png" alt="Logo Jurusan Teknologi Informasi">
+                </div>
+                <div class="footer-copy">
+                    <p>&copy; Dikantin. Seluruh hak cipta dilindungi.</p>
+                </div>
+            </div>
+
+            <hr class="footer-divider" style="margin: 20px 0; border-color: rgba(255,255,255,0.1);">
+
+            <div class="footer-bottom" style="display: flex; justify-content: space-between; gap: 40px; border-top: none;">
+
+                <div class="footer-desc" style="flex: 2;">
+                    <p style="margin: 0; line-height: 1.8;">Dikantin adalah platform informasi kuliner resmi Politeknik Negeri Jember (Polije). Dikembangkan oleh Jurusan Teknologi Informasi untuk memudahkan mahasiswa menemukan makanan favorit di lingkungan kampus.</p>
+                </div>
+
+                <div class="footer-links" style="flex: 1; text-align: right;">
+                    <h4 style="margin-bottom: 15px; margin-top: 0;">Navigasi</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px;">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="tentang.html">Tentang Kami</a></li>
+                        <li><a href="menu.html">Menu & Stan</a></li>
+                        <li><a href="kontak.html">Kontak & Bantuan</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/responsive-navbar.js"></script>
+</body>
+</html>
